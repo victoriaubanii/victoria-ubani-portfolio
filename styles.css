@@ -156,7 +156,7 @@ a{color:inherit}
 .plate{margin:0}
 .halftone{position:relative;overflow:hidden;background:var(--paper-2);border:1px solid var(--ink)}
 .halftone img{
-  width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:center 4%;
+  width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:center 11%;
   filter:saturate(.94) contrast(1.02);
 }
 .halftone::after{
