@@ -19,7 +19,7 @@ Readers who meet her writing through Substack or Medium and want to know who wro
 
 - Reflective writing only. Marketing, SEO and career-advice pieces are excluded at her instruction (29 November 2026).
 - No email address, no LinkedIn, no CV, no location, no "open to" statement, no enquiry form. Public links only: Substack and Medium.
-- No portrait. The photograph was removed with the rest of the personal detail.
+- The photograph is back at her request, with no caption, no location and no personal detail attached to it.
 - Titles, subtitles, dates and publications are as published.
 
 ## Constraints

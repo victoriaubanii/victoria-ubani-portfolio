@@ -2,7 +2,7 @@
 
 ## World
 
-A black bulletin. One page, set like a printed sheet at night: nameplate, a lead, an index of pieces, a colophon. No imagery, no cards, no controls beyond links.
+A black bulletin. One page, set like a printed sheet at night: nameplate, a lead, a halftone portrait, an index of pieces, a colophon. No cards, no controls beyond links.
 
 ## Colour
 
@@ -40,6 +40,7 @@ Two families, three sizes of voice.
 
 - **Issue band.** Sticky, full width, 11px uppercase, two links. Stacks under 620px.
 - **Nameplate.** The name at viewport scale, with a violet rule that registers into place over 800ms.
+- **Halftone plate.** The colour photograph, 4:5, `object-position: center 8%`, inside a light hairline border, with a dark dot screen at 45% multiply. No caption.
 - **Readings.** Date, Bodoni title, subtitle, spot source label. The whole row is the link. Hover underlines the title and turns it violet.
 - **Colophon.** Copyright left, Substack and Medium right.
 
@@ -49,6 +50,6 @@ One moment: the masthead rule slides 4px and fades in. Nothing else moves except
 
 ## Rules
 
-- No images, no portrait, no cards, no shadows, no icons, no pills.
+- One image only: the halftone portrait. No cards, no shadows, no icons, no pills.
 - No marketing copy, availability, contact details, location or CV.
 - The page ends at the writing.
