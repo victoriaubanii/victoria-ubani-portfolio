@@ -36,7 +36,7 @@ Plain, warm, specific. First person. Short sentences. No hype.
 ## Confirmed decisions
 
 - Career-first framing replaced by writing-only framing (2026-11-29).
-- Marketing work, credentials, roles, photograph, location, email, LinkedIn and CV all removed (2026-11-29).
+- Marketing work, credentials, roles, location, email, LinkedIn and CV removed (2026-11-29); the photograph was removed then restored the same evening, without a caption.
 - Interface in black (2026-11-29).
 
 ## Platform
