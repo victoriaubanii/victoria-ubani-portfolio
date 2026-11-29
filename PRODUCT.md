@@ -2,47 +2,42 @@
 
 ## What this is
 
-A one-page personal site for Victoria Ubani, a reflective writer and researcher in Lagos, Nigeria. It exists to get her hired into writing, research and content roles, and to make her published writing readable in one place.
+A single black page that points to Victoria Ubani's reflective writing. It is a link, not a CV: a reader arrives from Substack, Medium, a message or a bio link, sees who wrote the piece, and can open anything she has published.
 
-## Primary users
+## Primary user
 
-1. Hiring managers and founders evaluating her for writing, research, content strategy and marketing roles. They arrive from a CV, LinkedIn, a referral or a message, usually on a laptop, sometimes on a phone, with two to five minutes and no prior knowledge of her.
-2. Readers who meet her through Substack or Medium and want to know who wrote the piece. Secondary, but they are the reason the writing lives on the page.
+Readers who meet her writing through Substack or Medium and want to know who wrote it and what else exists. They arrive curious, on a phone as often as a laptop, and they leave by tapping a title.
 
-Success for the first group is a message sent. Success for the second is a subscription.
+## What the page must do
 
-## What the site must prove
+- State who she is and what she writes in one line.
+- List every reflective piece with its real title, date and publication, newest first.
+- Send the reader to the piece where it was published.
+- Stay quiet. No sales, no availability, no personal details.
 
-- She writes, and has published consistently: seven Substack dispatches between July and November 2026, seven Medium essays between February and October 2026, four in Illumination.
-- She can do the commercial version of the same skill: audience research, positioning, landing-page copy, email journeys, for named employers and one live funnel.
-- She is credible and specific, not a hobbyist: accounting background, three roles, three certifications, a real CV.
-- She is reachable immediately: email, Substack, Medium, LinkedIn.
+## Content rules
 
-## Content that must remain true
-
-- Every published piece links to the real URL. Titles, subtitles, publications and dates are as published.
-- Roles: Marketing Strategist, JEKO Design Studio (2026 to now, freelance); Marketing Associate, VOXA (2026, internship); Research & Business Development Executive, Universal Television & Media (2025 to 2026, contract).
-- Credentials: Udemy AI in Marketing; LinkedIn Learning Email & Newsletter Marketing Foundations; Aleph Digital Marketing Certification.
-- The CV PDF and its download link.
-- Contact: ubaniivictoria@gmail.com.
+- Reflective writing only. Marketing, SEO and career-advice pieces are excluded at her instruction (29 November 2026).
+- No email address, no LinkedIn, no CV, no location, no "open to" statement, no enquiry form. Public links only: Substack and Medium.
+- No portrait. The photograph was removed with the rest of the personal detail.
+- Titles, subtitles, dates and publications are as published.
 
 ## Constraints
 
-- No invented clients, metrics, testimonials, publications or availability claims.
-- Her own photograph, in colour, as she sent it. Not a generated or stock portrait.
-- Static site, no build step, no framework. Deploy target is Vercel, already live at https://victoria-ubani.vercel.app/.
-- Must read well on a phone. Hiring managers open links from messages.
-- Accessibility: keyboard reachable, sufficient contrast, reduced motion respected.
+- Black interface, her explicit request. Paper white type, one violet spot.
+- Static site, no build step. Deployed on Vercel at https://victoria-ubani.vercel.app/.
+- Must read on a phone.
+- Accessibility: keyboard reachable, contrast at or above 4.5:1, reduced motion respected.
 
 ## Voice
 
-Plain, warm, specific. First person. Short sentences. No hype, no agency jargon, no em dashes.
+Plain, warm, specific. First person. Short sentences. No hype.
 
 ## Confirmed decisions
 
-- Audience priority: both groups, career first (2026-11-29).
-- Design must stay readable, never experimental at the expense of reading (2026-11-29).
-- Photograph in colour is mandatory (2026-11-29).
+- Career-first framing replaced by writing-only framing (2026-11-29).
+- Marketing work, credentials, roles, photograph, location, email, LinkedIn and CV all removed (2026-11-29).
+- Interface in black (2026-11-29).
 
 ## Platform
 
@@ -50,4 +45,4 @@ web
 
 ## Stack
 
-Static HTML, CSS and a small script. Delegated to the builder; deployment stays on Vercel.
+Static HTML, CSS and a small script. Deployment stays on Vercel.
